@@ -6,7 +6,7 @@ The Seattle Fire Department’s operations planner decides which hours of the da
 ## Data
 - Publisher: City of Seattle, Seattle Fire Department (data.seattle.gov)
 - Link: https://data.seattle.gov/d/kzjm-xkqj
-- Date accessed: November 22, 2026.
+- Date accessed: November 22, 2026
 - License or terms: Public Domain (license field on the portal metadata)
 - Repo rule: LINK ONLY
 
@@ -62,4 +62,4 @@ The dispatch counts leave out how serious the calls were and how quickly crews r
 I expected 41,471 dispatch records for the call types in my pivot, and the check pivot showed 41,471. For D4, I checked that my finding matched the Aid Response count for the 4 p.m. hour. I also confirmed that the pivot counts matched the main dispatch sheet, which covers January 1 through June 30, 2025.
 
 ## Number trail
-See analysis/number-trail.md
+See [analysis/number-trail.md](https://github.com/annagibson865-lang/gmba634-term-project/blob/main/analysis/number-trail.md)
