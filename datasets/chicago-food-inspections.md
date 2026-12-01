@@ -19,7 +19,7 @@ Each row in the filtered data represents one Canvass or License inspection at a 
 - Pivot: rows facility_type, columns results, values Count of inspection_id. A second copy of the same pivot shows the values as % of Row Total.
 - Rows after my filters: 28,377
 - Check pivot: I expected 28,377 and found 28,377
-- Pivot file: analysis/chicago-food-inspections-pivot.csv
+- Pivot files: analysis/chicago-food-inspections-pivot.csv (counts) and analysis/chicago-food-inspections-percent-pivot.csv (same pivot shown as % of Row Total, where the 23.4% comes from)
 
 ## What the numbers show
 ```
@@ -308,4 +308,4 @@ The data cannot show how many staff hours inspections take by facility type, so 
 I expected 28,377 inspection records after applying my filters, and my check pivot matched that count. D4 checked whether the failed inspection count, total inspection count, and failure rate in my finding matched my pivot tables. I then revised my finding to include the date range, inspection types, and results included in the counts.
 
 ## Number trail
-See analysis/number-trail.md
+See [analysis/number-trail.md](https://github.com/annagibson865-lang/gmba634-term-project/blob/main/analysis/number-trail.md)
