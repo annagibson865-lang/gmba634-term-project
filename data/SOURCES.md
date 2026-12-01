@@ -1,6 +1,6 @@
 # Data sources
 
-One card per dataset I used. Copy the block below for each one.
+One card per dataset I used. 
 
 ## chicago-food-inspections
 - Publisher: City of Chicago (Chicago Department of Public Health), City of Chicago data portal
