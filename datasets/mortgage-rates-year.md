@@ -66,4 +66,4 @@ The historical data cannot show what mortgage rate the family would qualify for 
 I expected 620 weekly rate observations, and my check pivot showed 620. For D4, I checked the 2025 and 2026 averages in my finding against the pivot. I removed the word “slightly,” rounded both rates to two decimal places, and removed the blank row from the pivot.
 
 ## Number trail
-See analysis/number-trail.md
+See [analysis/number-trail.md](https://github.com/annagibson865-lang/gmba634-term-project/blob/main/analysis/number-trail.md)
